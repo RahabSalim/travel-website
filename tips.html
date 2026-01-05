@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نصائح السفر - Travel Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background-attachment: fixed;
+            color: #333;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 40px 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            animation: slideDown 0.8s ease-out;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.1) 50%, transparent 70%);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        @keyframes slideDown {
+            from { 
+                opacity: 0; 
+                transform: translateY(-50px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+
+        header h1 {
+            color: white;
+            font-size: 2.8em;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            margin-bottom: 35px;
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 25px;
+            position: relative;
+            z-index: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            padding: 0 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 17px;
+            padding: 14px 28px;
+            border-radius: 50px;
+            display: inline-block;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+            backdrop-filter: blur(15px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        nav a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        nav a:hover::before {
+            left: 100%;
+        }
+
+        nav a:hover {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.25));
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        nav a:active {
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        .main-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .page-intro {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%);
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            margin-bottom: 40px;
+            text-align: center;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from { 
+                opacity: 0; 
+                transform: translateY(30px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+
+        .page-intro h2 {
+            color: #f5576c;
+            font-size: 2.2em;
+            margin-bottom: 15px;
+        }
+
+        .page-intro p {
+            font-size: 1.2em;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .tip-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%);
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            transition: all 0.4s ease;
+            padding: 25px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        .tip-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(245, 87, 108, 0.3);
+        }
+
+        .tip-card h3 {
+            color: #f5576c;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+
+        .tip-card p {
+            color: #555;
+            font-size: 1.1em;
+            line-height: 1.7;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #434343 0%, #000000 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 8px 0;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            nav a {
+                padding: 12px 20px;
+                font-size: 15px;
+            }
+
+            .tips-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tip-card h3 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>💡نصائح السفر</h1>
+        <nav>
+            <a href="index.html">🏠 الرئيسية</a>
+            <a href="destinations.html">🌍 وجهات السفر</a>
+            <a href="tips.html" class="active">💡 نصائح السفر</a>
+            <a href="gallery.html">📸 الصور والفيديوهات</a>
+            <a href="contact.html">📧 تواصل معنا</a>
+        </nav>
+    </header>
+
+    <div class="main-container">
+        <div class="page-intro">
+            <h2>✈️ نصائح مهمة قبل السفر</h2>
+            <p>اتبع هذه النصائح لجعل رحلتك ممتعة وآمنة وخالية من المتاعب.</p>
+        </div>
+
+        <div class="tips-grid">
+            <div class="tip-card">
+                <h3>📅 احجز مبكرًا</h3>
+                <p>احجز رحلتك مبكرًا للحصول على أفضل الأسعار وتجنب الارتفاع المفاجئ في الأسعار.</p>
+            </div>
+            <div class="tip-card">
+                <h3>🛂 وثائق السفر</h3>
+                <p>احمل نسخة من جواز السفر والوثائق المهمة لتجنب أي مشاكل أثناء السفر.</p>
+            </div>
+            <div class="tip-card">
+                <h3>🧳 حقيبة السفر</h3>
+                <p>تجنب الوزن الزائد في حقيبة السفر لتوفير الراحة وتجنب دفع رسوم إضافية.</p>
+            </div>
+            <div class="tip-card">
+                <h3>🌐 تعرف على الثقافة</h3>
+                <p>تعرّف على ثقافة البلد والعادات المحلية قبل السفر لتجنب أي مواقف محرجة.</p>
+            </div>
+            <div class="tip-card">
+                <h3>🩺 تأمين السفر</h3>
+                <p>احرص على شراء تأمين سفر لتغطية الطوارئ الطبية والأضرار المحتملة.</p>
+            </div>
+            <div class="tip-card">
+                <h3>📞 أرقام الطوارئ</h3>
+                <p>احتفظ بأرقام الطوارئ والعناوين المهمة لتسهيل التعامل مع أي حالة طارئة.</p>
+            </div>
+           
+        </div>
+    </div>
+
+  <footer>
+    <p>© 2024 Travel Website - جميع الحقوق محفوظة</p>
+    <p>صُنع بكل ❤️ لعشاق السفر والمغامرة — بواسطة نور الهدى عبد الله القاسمية</p>
+</footer>
+
+</body>
+</html>

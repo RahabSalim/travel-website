@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>📸 الصور والفيديوهات - Travel Website</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: #333;
+        min-height: 100vh;
+    }
+
+    header {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        padding: 40px 20px;
+        text-align: center;
+        color: white;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        position: relative;
+    }
+
+    nav {
+        margin-top: 20px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 12px 25px;
+        border-radius: 50px;
+        background: rgba(255,255,255,0.15);
+        transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+        background: rgba(255,255,255,0.35);
+    }
+
+    .main-container {
+        max-width: 1400px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+
+    .page-intro {
+        text-align: center;
+        margin-bottom: 50px;
+        color: #fff;
+    }
+
+    .page-intro h2 {
+        font-size: 2.5em;
+        margin-bottom: 15px;
+        color: #ffd700;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        gap: 30px;
+    }
+
+    .gallery-card {
+        background: rgba(255,255,255,0.95);
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        transition: transform 0.3s ease;
+        text-align: center;
+    }
+
+    .gallery-card:hover {
+        transform: scale(1.03);
+    }
+
+    .gallery-card img,
+    .gallery-card iframe {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        border-bottom: 2px solid #f5576c;
+        border-radius: 0 0 20px 20px;
+    }
+
+    .gallery-card h3 {
+        margin: 15px 0;
+        font-size: 1.8em;
+        color: #f5576c;
+    }
+
+    footer {
+        background: linear-gradient(135deg, #434343 0%, #000000 100%);
+        color: white;
+        text-align: center;
+        padding: 30px;
+        margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+        .gallery-card img,
+        .gallery-card iframe {
+            height: 300px;
+        }
+        .gallery-card h3 {
+            font-size: 1.5em;
+        }
+    }
+</style>
+</head>
+<body>
+<header>
+    <h1>📸 الصور والفيديوهات</h1>
+    <nav>
+        <a href="index.html">🏠 الرئيسية</a>
+        <a href="destinations.html">🌍 وجهات السفر</a>
+        <a href="tips.html">💡 نصائح السفر</a>
+        <a href="gallery.html" class="active">📸 الصور والفيديوهات</a>
+        <a href="contact.html">📧 تواصل معنا</a>
+    </nav>
+</header>
+
+<div class="main-container">
+    <div class="page-intro">
+        <h2>🌟 استمتع بمشاهدة الصور والفيديوهات</h2>
+        <p>مجموعة مختارة من أجمل الصور والفيديوهات لأشهر الوجهات السياحية حول العالم.</p>
+    </div>
+
+    <div class="gallery-grid">
+        <!-- دبي -->
+        <div class="gallery-card">
+            <h3>دبي - متحف المستقبل</h3>
+            <img src="https://images.pexels.com/photos/29555692/pexels-photo-29555692.jpeg?auto=compress&cs=tinysrgb&h=600&w=800" alt="دبي - متحف المستقبل">
+        </div>
+
+<!-- فيديو مصر كرابط كبير -->
+<div class="gallery-card" style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 300px; border: 2px solid #f5576c; border-radius: 15px; background: #ffeedd; margin: 20px 0;">
+    <h3>مصر - فيديو رحلة</h3>
+    <a href="https://www.youtube.com/watch?v=BapSQFJPMM0" target="_blank" 
+       style="font-size: 28px; font-weight: bold; color: #f5576c; text-decoration: none; padding: 15px 30px; border: 2px solid #f5576c; border-radius: 12px; background: #fff; transition: all 0.3s; text-align: center;">
+       اضغط هنا
+    </a>
+</div>
+
+
+
+
+
+</div>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2024 Travel Website - جميع الحقوق محفوظة</p>
+    <p>صُنع بكل ❤️ لعشاق السفر والمغامرة — بواسطة نور الهدى عبد الله القاسمية</p>
+</footer>
+
+</body>
+</html>
